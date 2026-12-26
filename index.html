@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Marcas Famosas | Loja de roupa no Centro de Bauru</title>
+<meta name="description" content="Marcas Famosas, loja de roupa na Rua Rio Branco, Centro de Bauru. Veja as peças e peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Onest:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--den:#101c33;--den2:#18294a;--jea:#3f6190;--neo:#d6f31c;--cou:#b4642a;--pap:#f1efe8;--tin:#0e1420;--m:20px}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font-family:Onest,system-ui,sans-serif;background:var(--pap);color:var(--tin);line-height:1.5;font-size:16px}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:Unbounded,sans-serif;line-height:1.08;font-weight:900;letter-spacing:-.01em}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--m)}
+section{padding:64px 0}
+.eti{display:inline-flex;align-items:center;gap:8px;background:var(--neo);color:var(--tin);font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px 6px 10px;border-radius:3px 12px 12px 3px}
+.eti::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--den);flex:none}
+.btn{display:inline-block;background:var(--neo);color:var(--tin);font-weight:700;text-decoration:none;padding:15px 24px;border-radius:4px;border:2px solid var(--neo);text-align:center}
+.btn.v{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn.d{background:var(--den);border-color:var(--den);color:#fff}
+
+/* topo */
+.topo{background:var(--den);color:#fff;padding:0;position:relative;overflow:hidden}
+.topo .g{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.topo .foto{position:relative;aspect-ratio:4/4.3;overflow:hidden;background:var(--den2)}
+.topo .foto img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.topo .foto::after{content:"";position:absolute;inset:auto 0 0 0;height:26%;background:linear-gradient(transparent,var(--den))}
+.topo .tx{padding:8px var(--m) 52px}
+.topo h1{font-size:clamp(34px,10.4vw,58px);margin:16px 0 18px;text-transform:uppercase}
+.topo h1 em{font-style:normal;color:var(--neo)}
+.topo p{color:#cfd7e6;max-width:46ch;margin-bottom:26px}
+.topo .bt{display:flex;gap:12px;flex-wrap:wrap}
+.nome{display:flex;justify-content:space-between;align-items:center;padding:16px var(--m);font-family:Unbounded;font-weight:700;font-size:13px;letter-spacing:.06em;border-bottom:1px solid rgba(255,255,255,.14)}
+.nome span:last-child{color:var(--neo);font-family:Onest;font-size:13px;font-weight:500}
+.fio{position:absolute;left:0;right:0;top:0;height:5px;background:repeating-linear-gradient(90deg,var(--jea) 0 14px,var(--den) 14px 18px)}
+
+/* faixa */
+.faixa{background:var(--neo);color:var(--tin);padding:18px 0;overflow:hidden;white-space:nowrap}
+.faixa .tr{display:inline-flex;gap:34px;animation:rola 28s linear infinite;font-family:Unbounded;font-weight:700;font-size:15px;text-transform:uppercase}
+.faixa .tr span::after{content:"/";margin-left:34px;opacity:.5}
+@keyframes rola{to{transform:translateX(-50%)}}
+
+/* vitrine */
+.vit{background:var(--pap)}
+.vit h2,.gal h2,.dep h2,.ped h2,.duv h2,.hor h2,.lj h2{font-size:clamp(28px,7.6vw,44px);margin:14px 0 14px;text-transform:uppercase}
+.vit .intro{max-width:52ch;color:#3b4456;margin-bottom:36px}
+.lista{display:grid;grid-template-columns:minmax(0,1fr);gap:56px}
+.peca{position:relative;display:flex;flex-direction:column;min-width:0}
+.peca .foto{aspect-ratio:4/5;overflow:hidden;background:#dcd8cc;border-radius:2px}
+.peca .foto img{width:100%;height:100%;object-fit:cover}
+.tag{position:relative;margin:-38px 14px 0 auto;width:min(86%,330px);background:#fff;border:2px solid var(--tin);border-radius:4px 22px 22px 4px;padding:18px 18px 18px 40px;box-shadow:6px 6px 0 var(--den)}
+.tag::before{content:"";position:absolute;left:12px;top:50%;width:14px;height:14px;margin-top:-7px;border-radius:50%;background:var(--pap);border:2px solid var(--tin)}
+.tag .n{font-family:Unbounded;font-size:11px;font-weight:700;color:var(--jea);letter-spacing:.1em}
+.tag h3{font-size:19px;margin:4px 0 8px;text-transform:uppercase}
+.tag p{font-size:14.5px;color:#3b4456;margin-bottom:14px}
+.tag .btn{padding:11px 18px;font-size:14px;background:var(--den);border-color:var(--den);color:#fff}
+.tag .btn b{color:var(--neo)}
+
+/* corredor */
+.lj{background:var(--den);color:#fff;position:relative}
+.lj .g{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;align-items:center}
+.lj .foto{aspect-ratio:3/4;overflow:hidden;border-radius:2px;max-height:620px}
+.lj .foto img{width:100%;height:100%;object-fit:cover}
+.lj p{color:#cfd7e6;margin-bottom:14px;max-width:50ch}
+.lj .dados{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+.dado{border:1px solid rgba(255,255,255,.22);padding:14px;border-radius:3px}
+.dado b{display:block;font-family:Unbounded;font-size:26px;color:var(--neo)}
+.dado span{font-size:13px;color:#cfd7e6}
+
+/* galeria */
+.gal{background:#e6e2d6}
+.gal .mos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:28px}
+.gal .mos figure{aspect-ratio:3/4;overflow:hidden;position:relative;background:#cfcabb}
+.gal .mos figure:nth-child(1),.gal .mos figure:nth-child(8){grid-column:1/-1;aspect-ratio:4/3}
+.gal .mos img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:8px;bottom:8px;background:var(--neo);font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 8px;border-radius:2px}
+
+/* depoimentos */
+.dep{background:var(--jea);color:#fff}
+.dep .cx{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:28px}
+.dep blockquote{background:var(--den);padding:26px 24px 22px;border-radius:2px;position:relative}
+.dep blockquote::before{content:"5,0";position:absolute;top:-12px;right:16px;background:var(--neo);color:var(--tin);font-family:Unbounded;font-weight:700;font-size:12px;padding:4px 10px;border-radius:3px}
+.dep blockquote p{font-size:17px;margin-bottom:14px}
+.dep cite{font-style:normal;font-size:13px;color:#b8c6df}
+.dep .nota{color:#e6edf8;max-width:52ch}
+
+/* pedido */
+.ped{background:var(--pap)}
+form[data-pedido]{margin-top:26px;background:#fff;border:2px solid var(--tin);padding:24px 20px;border-radius:4px 26px 4px 4px;box-shadow:8px 8px 0 var(--den);max-width:680px}
+fieldset{border:0}
+legend{font-family:Unbounded;font-weight:700;font-size:15px;margin-bottom:14px;text-transform:uppercase}
+fieldset label{display:flex;align-items:center;gap:12px;border:2px solid #c9c5b8;padding:13px 14px;margin-bottom:9px;border-radius:3px;cursor:pointer;font-weight:500}
+fieldset label:has(:checked){border-color:var(--tin);background:var(--neo)}
+fieldset label:has(:focus-visible){outline:3px solid var(--jea);outline-offset:2px}
+fieldset input{width:20px;height:20px;accent-color:var(--den);flex:none}
+form>label{display:block;font-size:14px;font-weight:700;margin:16px 0 6px}
+form input[type=text]{width:100%;padding:13px;border:2px solid #c9c5b8;border-radius:3px;font:inherit;background:#fff}
+[data-msg]{background:var(--pap);border-left:5px solid var(--neo);padding:14px;margin:18px 0;font-size:15px}
+form .btn{display:block;width:100%;background:var(--den);border-color:var(--den);color:#fff}
+form .btn::after{content:" \2192";color:var(--neo)}
+
+/* dúvidas */
+.duv{background:var(--den2);color:#fff}
+.duv details{border-top:1px solid rgba(255,255,255,.22);padding:4px 0}
+.duv details:last-of-type{border-bottom:1px solid rgba(255,255,255,.22)}
+.duv summary{cursor:pointer;list-style:none;padding:18px 36px 18px 0;font-weight:700;font-size:17px;position:relative}
+.duv summary::-webkit-details-marker{display:none}
+.duv summary::after{content:"+";position:absolute;right:4px;top:12px;font-family:Unbounded;font-size:24px;color:var(--neo);transition:transform .25s}
+.duv details[open] summary::after{transform:rotate(45deg)}
+.duv details p{padding:0 0 20px;color:#cfd7e6;max-width:56ch}
+.duv .lista-d{margin-top:26px;max-width:760px}
+
+/* horário */
+.hor{background:var(--pap);padding-bottom:calc(64px + 90px)}
+.hor .g{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.hor ul{list-style:none;border:2px solid var(--tin);background:#fff;border-radius:4px}
+.hor li{display:flex;justify-content:space-between;gap:12px;padding:13px 18px;border-bottom:1px dashed #b9b5a8}
+.hor li:last-child{border-bottom:0;color:#7a7f8c}
+.hor li b{font-weight:700}
+.end{background:var(--den);color:#fff;padding:26px 22px;border-radius:4px}
+.end p{margin:10px 0 18px;color:#cfd7e6}
+.end strong{color:#fff;font-size:19px;display:block}
+footer{background:var(--tin);color:#8d97ab;padding:26px var(--m) 110px;font-size:13px;text-align:center}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;transform:translateY(170%);transition:transform .35s cubic-bezier(.23,1,.32,1)}
+.fixo.v{transform:none}
+.fixo .btn{display:block;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+@media(min-width:820px){
+ section{padding:96px 0}
+ .topo .g{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:min(860px,100vh)}
+ .topo .foto{order:2;aspect-ratio:auto;height:100%}
+ .topo .foto::after{inset:0 auto 0 0;width:22%;height:auto;background:linear-gradient(90deg,var(--den),transparent)}
+ .topo .tx{order:1;align-self:center;padding:40px 48px 40px max(var(--m),calc((100vw - 1180px)/2 + 20px))}
+ .nome{padding:18px max(var(--m),calc((100vw - 1180px)/2 + 20px))}
+ .lista{grid-template-columns:repeat(6,minmax(0,1fr));gap:64px 28px}
+ .peca{grid-column:span 2}
+ .peca:nth-child(4){grid-column:2/span 2}.peca:nth-child(5){grid-column:span 2}
+ .lj .g{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px}
+ .gal .mos{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .gal .mos figure:nth-child(1){grid-column:span 2;grid-row:span 1;aspect-ratio:auto}
+ .gal .mos figure:nth-child(8){grid-column:span 2;aspect-ratio:auto}
+ .dep .cx{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hor .g{grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
+ .fixo{display:none}
+ .tag{margin-top:-44px}
+}
+@media(prefers-reduced-motion:reduce){.faixa .tr{animation:none}}
+</style>
+</head>
+<body>
+
+<header class="topo">
+ <div class="fio"></div>
+ <div class="nome"><span>MARCAS FAMOSAS</span><span>Rua Rio Branco, 949 · Bauru</span></div>
+ <div class="g">
+  <div class="foto" data-entra="foto"><div class="pic"><img src="img/f2.jpg" width="1100" height="1467" alt="Jaqueta de efeito couro caramelo em manequim, com jeans ao fundo"></div></div>
+  <div class="tx">
+   <span class="eti" data-abre="0">Loja de roupa no Centro</span>
+   <h1 data-abre="1">Peça no <em>cabide</em>,<br>jeans na parede, etiqueta na mão.</h1>
+   <p data-abre="2">Jaquetas, blusas, tricô e muito jeans na Rua Rio Branco, em Bauru. Veja algumas peças aqui e peça pelo WhatsApp.</p>
+   <div class="bt" data-cta-topo data-abre="3">
+    <a class="btn" data-btn data-botao-topo href="#pedido">Monte o seu pedido</a>
+    <a class="btn v" data-btn href="#pecas">Ver as peças</a>
+   </div>
+  </div>
+ </div>
+</header>
+
+<div class="faixa" aria-hidden="true"><div class="tr">
+ <span>Nota 4,6 no Google</span><span>71 avaliações</span><span>Jaquetas</span><span>Blusas</span><span>Tricô</span><span>Jeans</span><span>Centro de Bauru</span>
+ <span>Nota 4,6 no Google</span><span>71 avaliações</span><span>Jaquetas</span><span>Blusas</span><span>Tricô</span><span>Jeans</span><span>Centro de Bauru</span>
+</div></div>
+
+<section class="vit" id="pecas">
+ <div class="wrap">
+  <span class="eti">Peças da vitrine</span>
+  <h2>Cinco peças pra começar</h2>
+  <p class="intro">Fotos da própria loja. Gostou de alguma? Toque no botão da etiqueta e a mensagem já sai pronta no WhatsApp. Valores e tamanhos, a loja passa na conversa.</p>
+  <div class="lista">
+
+   <article class="peca" data-entra="foto">
+    <div class="foto"><div class="pic"><img loading="lazy" src="img/f2.jpg" width="1100" height="1467" alt="Jaqueta de efeito couro caramelo com bolsos de zíper"></div></div>
+    <div class="tag"><div class="n">PEÇA 01</div><h3>Jaqueta efeito couro caramelo</h3><p>Zíper, dois bolsos na frente e punho de malha canelada.</p>
+    <a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5514991412500?text=Oi!%20Vim%20pelo%20site%20e%20quero%20saber%20da%20jaqueta%20efeito%20couro%20caramelo.%20Tem%20em%20qual%20tamanho%20e%20qual%20o%20valor%3F">Pedir esta <b>→</b></a></div>
+   </article>
+
+   <article class="peca" data-entra="foto">
+    <div class="foto"><div class="pic"><img loading="lazy" src="img/f5.jpg" width="1100" height="1467" alt="Jaqueta preta de efeito couro com gola e bolsos de zíper"></div></div>
+    <div class="tag"><div class="n">PEÇA 02</div><h3>Jaqueta efeito couro preta</h3><p>Gola alta, bolsos com zíper e barra canelada. Fecha na frente.</p>
+    <a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5514991412500?text=Oi!%20Vim%20pelo%20site%20e%20quero%20saber%20da%20jaqueta%20efeito%20couro%20preta.%20Tem%20em%20qual%20tamanho%20e%20qual%20o%20valor%3F">Pedir esta <b>→</b></a></div>
+   </article>
+
+   <article class="peca" data-entra="foto">
+    <div class="foto"><div class="pic"><img loading="lazy" src="img/f3.jpg" width="1100" height="1467" alt="Blusa marrom com estampa de folhas e manga bufante"></div></div>
+    <div class="tag"><div class="n">PEÇA 03</div><h3>Blusa estampa de folhas</h3><p>Fundo marrom, folhas em tom claro e manga com franzido.</p>
+    <a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5514991412500?text=Oi!%20Vim%20pelo%20site%20e%20quero%20saber%20da%20blusa%20marrom%20com%20estampa%20de%20folhas.%20Tem%20em%20qual%20tamanho%20e%20qual%20o%20valor%3F">Pedir esta <b>→</b></a></div>
+   </article>
+
+   <article class="peca" data-entra="foto">
+    <div class="foto"><div class="pic"><img loading="lazy" src="img/f4.jpg" width="1100" height="1467" alt="Blusa off-white com estampa de folhas, gola alta e manga longa"></div></div>
+    <div class="tag"><div class="n">PEÇA 04</div><h3>Blusa off-white de folhas</h3><p>Gola alta, manga longa e estampa de folhas em bege.</p>
+    <a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5514991412500?text=Oi!%20Vim%20pelo%20site%20e%20quero%20saber%20da%20blusa%20off-white%20de%20folhas.%20Tem%20em%20qual%20tamanho%20e%20qual%20o%20valor%3F">Pedir esta <b>→</b></a></div>
+   </article>
+
+   <article class="peca" data-entra="foto">
+    <div class="foto"><div class="pic"><img loading="lazy" src="img/f1.jpg" width="1100" height="1467" alt="Blusa de tricô preta com manga longa e calça bege"></div></div>
+    <div class="tag"><div class="n">PEÇA 05</div><h3>Tricô preto com calça bege</h3><p>Blusa preta de manga longa para combinar com a calça de cintura alta.</p>
+    <a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5514991412500?text=Oi!%20Vim%20pelo%20site%20e%20quero%20saber%20da%20blusa%20preta%20de%20tric%C3%B4%20e%20da%20cal%C3%A7a%20bege.%20Tem%20em%20qual%20tamanho%20e%20qual%20o%20valor%3F">Pedir esta <b>→</b></a></div>
+   </article>
+
+  </div>
+ </div>
+</section>
+
+<section class="lj">
+ <div class="wrap g">
+  <div data-entra="foto"><div class="foto pic"><img loading="lazy" src="img/f0.jpg" width="900" height="1600" alt="Corredor da loja com araras de roupa dos dois lados e mesa de vidro com camisas"></div></div>
+  <div>
+   <span class="eti">A loja</span>
+   <h2>Araras dos dois lados, corredor pra andar</h2>
+   <p data-palavras>Entrou, escolheu, provou. Na Marcas Famosas a roupa fica à vista, em araras dos dois lados do corredor, e quem atende mostra a peça que melhor veste.</p>
+   <p>Fica na Rua Rio Branco, 949, no Centro de Bauru.</p>
+   <div class="dados">
+    <div class="dado"><b>4,6</b><span>nota no Google</span></div>
+    <div class="dado"><b>71</b><span>avaliações de clientes</span></div>
+   </div>
+   <div style="margin-top:26px"><a class="btn" data-btn target="_blank" rel="noopener" href="https://maps.google.com/?cid=5618057752749102261">Ver no mapa</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="gal">
+ <div class="wrap">
+  <span class="eti">De perto</span>
+  <h2>Cabide, tecido e etiqueta</h2>
+  <div class="mos">
+   <figure data-entra="foto"><div class="pic"><img loading="lazy" src="img/g1.jpg" width="900" height="1200" alt="Jaqueta caramelo no cabide com etiqueta neon"></div><figcaption>No cabide</figcaption></figure>
+   <figure><img loading="lazy" src="img/c-zip.jpg" width="800" height="800" alt="Detalhe dos bolsos de zíper da jaqueta caramelo"><figcaption>Zíper</figcaption></figure>
+   <figure><img loading="lazy" src="img/g2.jpg" width="900" height="1200" alt="Jaqueta preta em manequim diante de parede de jeans"><figcaption>Parede de jeans</figcaption></figure>
+   <figure><img loading="lazy" src="img/c-folhas.jpg" width="800" height="800" alt="Detalhe da estampa de folhas off-white"><figcaption>Estampa</figcaption></figure>
+   <figure><img loading="lazy" src="img/g3.jpg" width="900" height="1200" alt="Blusa de folhas dobrada na prateleira"><figcaption>Dobrada</figcaption></figure>
+   <figure><img loading="lazy" src="img/c-etiqueta.jpg" width="800" height="800" alt="Etiqueta neon pendurada na calça preta"><figcaption>Etiqueta neon</figcaption></figure>
+   <figure><img loading="lazy" src="img/c-bege.jpg" width="800" height="730" alt="Blusa preta e calça bege em manequim"><figcaption>Preto e bege</figcaption></figure>
+   <figure data-entra="foto"><div class="pic"><img loading="lazy" src="img/g4.jpg" width="900" height="1200" alt="Blusa marrom de folhas no cabide"></div><figcaption>Marrom e creme</figcaption></figure>
+  </div>
+  <p style="margin-top:14px;font-size:13px;color:#4a5160">Algumas imagens são ilustrativas das peças da loja.</p>
+ </div>
+</section>
+
+<section class="dep">
+ <div class="wrap">
+  <span class="eti">No Google</span>
+  <h2>Quem compra, volta</h2>
+  <p class="nota">Nota 4,6 em 71 avaliações. Algumas, escritas por clientes:</p>
+  <div class="cx">
+   <blockquote data-entra="sobe"><p>“Sou cliente há mais de 20 anos, se mantenho sinal de que produtos são bons e atendimento exemplar”</p><cite>Luiz Fernando R., no Google</cite></blockquote>
+   <blockquote><p>“Muita variedade e ótimo atendimento”</p><cite>Reinaldo B., no Google</cite></blockquote>
+   <blockquote><p>“Loja cheia de roupas lindas, preço bom e ótimo atendimento.”</p><cite>Alda V., no Google</cite></blockquote>
+   <blockquote data-entra="sobe"><p>“Na minha opinião, melhor loja de vestuários de Bauru. Impossível sair da loja sem comprar nada. Vendedora e proprietário sempre dispostos a mostrar a roupa que melhor lhe vestir.”</p><cite>Sandra S., no Google</cite></blockquote>
+  </div>
+ </div>
+</section>
+
+<section class="ped" id="pedido">
+ <div class="wrap">
+  <span class="eti">Pelo WhatsApp</span>
+  <h2>Monte o seu pedido</h2>
+  <p style="max-width:50ch;color:#3b4456">Marque o que te interessou. A mensagem se escreve sozinha e você só envia.</p>
+  <form data-pedido="5514991412500" data-oi="Oi, Marcas Famosas! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Tem em qual tamanho e qual o valor?">
+   <fieldset><legend>O que te interessou?</legend>
+    <label><input type="checkbox" value="a jaqueta efeito couro caramelo">Jaqueta efeito couro caramelo</label>
+    <label><input type="checkbox" value="a jaqueta efeito couro preta">Jaqueta efeito couro preta</label>
+    <label><input type="checkbox" value="a blusa de folhas marrom">Blusa de folhas marrom</label>
+    <label><input type="checkbox" value="a blusa off-white de folhas">Blusa off-white de folhas</label>
+    <label><input type="checkbox" value="a blusa preta de tricô">Blusa preta de tricô</label>
+    <label><input type="checkbox" value="calças e jeans">Calças e jeans</label>
+   </fieldset>
+   <label for="det">Algum detalhe? (opcional)</label>
+   <input id="det" type="text" maxlength="160" placeholder="Seu tamanho, a cor, para quando">
+   <p data-msg aria-live="polite">Oi, Marcas Famosas! Vim pelo site e quero fazer um pedido.</p>
+   <a class="btn" data-btn data-envia href="https://wa.me/5514991412500" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+  </form>
+ </div>
+</section>
+
+<section class="duv">
+ <div class="wrap">
+  <span class="eti">Dúvidas</span>
+  <h2>O que perguntam antes de ir</h2>
+  <div class="lista-d">
+   <details><summary>Como faço para pedir?</summary><p>Marque as peças em "Monte o seu pedido" e toque em enviar. A conversa abre no WhatsApp da loja, com a mensagem pronta.</p></details>
+   <details><summary>Quanto custa?</summary><p>Os valores a loja passa na conversa, peça por peça. Pergunte no WhatsApp.</p></details>
+   <details><summary>Tem o meu tamanho?</summary><p>Pergunte no WhatsApp. A loja confere o que tem na hora e te responde.</p></details>
+   <details><summary>Dá para ir até a loja?</summary><p>Dá. Fica na Rua Rio Branco, 949, no Centro de Bauru. De segunda a sexta das 9h às 18h e aos sábados das 9h às 17h.</p></details>
+   <details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp.</p></details>
+   <details><summary>As fotos são das peças da loja?</summary><p>Sim, as fotos das peças vêm da própria loja. Algumas imagens da galeria são ilustrativas.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="hor">
+ <div class="wrap g">
+  <div>
+   <span class="eti">Horário</span>
+   <h2 style="margin-bottom:22px">Quando a porta está aberta</h2>
+   <ul>
+    <li><span>Segunda a sexta</span><b>09:00 às 18:00</b></li>
+    <li><span>Sábado</span><b>09:00 às 17:00</b></li>
+    <li><span>Domingo</span><b>Fechado</b></li>
+   </ul>
+  </div>
+  <div class="end">
+   <span class="eti">Endereço</span>
+   <p><strong>Rua Rio Branco, 949</strong>Centro, Bauru - SP, 17015-310</p>
+   <p>WhatsApp: (14) 99141-2500</p>
+   <a class="btn" data-btn target="_blank" rel="noopener" href="https://maps.google.com/?cid=5618057752749102261">Abrir no mapa</a>
+  </div>
+ </div>
+</section>
+
+<footer>Marcas Famosas · Rua Rio Branco, 949 · Centro, Bauru - SP</footer>
+
+<div class="fixo" id="fixo"><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5514991412500?text=Oi!%20Vim%20pelo%20site%20da%20Marcas%20Famosas.">Chamar no WhatsApp</a></div>
+<script>
+(function(){var f=document.getElementById('fixo');function s(){f.classList.toggle('v',scrollY>innerHeight*.8)}addEventListener('scroll',s,{passive:true});s()})();
+</script>
+<script src="kit.js" defer></script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body>
+</html>
